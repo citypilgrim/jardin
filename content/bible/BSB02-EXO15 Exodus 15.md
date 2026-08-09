@@ -2,7 +2,7 @@
 title: "Exod 15"
 author: ["ninetyfourthings"]
 date: 2026-01-08T00:00:00+08:00
-lastmod: 2026-01-08T00:00:00+08:00
+lastmod: 2026-03-13T00:00:00+08:00
 tags: ["bible", "bsb", "faith"]
 draft: false
 ---
@@ -10,15 +10,15 @@ draft: false
 1.  Then Moses and the Israelites sang this song to the LORD:  “I will sing to the LORD,for He is highly exalted.The horse and riderHe has thrown into the sea.
 2.  The LORD is my strength and my song,and He has become my salvation.He is my God, and I will praise Him,my father’s God, and I will exalt Him.
 3.  The LORD is a warrior,the LORD is His name.
-4.  Pharaoh’s chariots and armyHe has cast into the sea;the finest of his officersare drowned in the Red Sea.
+4.  Pharaoh’s chariots and army He has cast into the sea;the finest of his officers are drowned in the Red Sea.
 5.  The depths have covered them;they sank there like a stone.
 6.  Your right hand, O LORD,is majestic in power;Your right hand, O LORD,has shattered the enemy.
 7.  You overthrew Your adversariesby Your great majesty.You unleashed Your burning wrath;it consumed them like stubble.
-8.  At the blast of Your nostrilsthe waters piled up;like a wall the currents stood firm;the depths congealed in the heart of the sea.
+8.  At the blast of Your nostrils the waters piled up;like a wall the currents stood firm;the depths congealed in the heart of the sea.
 9.  The enemy declared,‘I will pursue, I will overtake.I will divide the spoils;I will gorge myself on them.I will draw my sword;my hand will destroy them.’
-10. But You blew with Your breath,and the sea covered them.They sank like leadin the mighty waters.
-11. Who among the gods is like You, O LORD?Who is like You—majestic in holiness,revered with praises,performing wonders?
-12. You stretched out Your right hand,and the earth swallowed them up.
+10. But You blew with Your breath, and the sea covered them. They sank like lead in the mighty waters.
+11. Who among the gods is like You, O LORD? Who is like You—majestic in holiness,revered with praises,performing wonders?
+12. You stretched out Your right hand, and the earth swallowed them up.
 13. With loving devotion You will leadthe people You have redeemed;with Your strength You will guide themto Your holy dwelling.
 14. The nations will hear and tremble;anguish will grip the dwellers of Philistia.
 15. Then the chiefs of Edom will be dismayed;trembling will seize the leaders of Moab;those who dwell in Canaan will melt away,
